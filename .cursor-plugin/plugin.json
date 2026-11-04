@@ -1,0 +1,31 @@
+{
+  "name": "sisense",
+  "displayName": "Sisense",
+  "version": "1.0.0",
+  "description": "Query your Sisense data in natural language and build charts and dashboards.",
+  "author": {
+    "name": "Sisense",
+    "email": "erez.pedro@sisense.com"
+  },
+  "homepage": "https://docs.sisense.com/main/SisenseLinux/mcp-server.htm",
+  "repository": "https://github.com/sisense/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "sisense",
+    "analytics",
+    "business intelligence",
+    "dashboards",
+    "charts",
+    "data",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "sisense",
+    "analytics",
+    "data",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
