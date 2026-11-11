@@ -1,7 +1,6 @@
 {
   "mcpServers": {
     "sisense": {
-      "type": "http",
       "url": "https://mcp.sisense.com/mcp"
     }
   }
